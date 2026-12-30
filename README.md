@@ -59,19 +59,6 @@ class Pongpreecha:
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,ros,raspberrypi,arduino,blender,docker,gcp,aws,azure" alt="PyTorch, TensorFlow, OpenCV, ROS, Raspberry Pi, Arduino, Blender, Docker, Google Cloud, AWS, Azure" />
 </p>
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PongpreechaSuea&theme=tokyonight" width="100%" alt="GitHub profile summary" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PongpreechaSuea&theme=tokyonight&hide_border=true" width="49%" alt="GitHub contribution streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PongpreechaSuea&theme=tokyonight" width="49%" alt="Repositories per language" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PongpreechaSuea&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="" />
 </p>
