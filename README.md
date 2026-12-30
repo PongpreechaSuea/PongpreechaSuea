@@ -25,6 +25,12 @@ class Pongpreecha:
     mission   = "Technology that seamlessly integrates with human life"
 ```
 
+## 🔭 Currently Building
+
+- 👥 **Vision analytics**: people counting with a web console (YOLO, Python, TypeScript, Next.js)
+- 🧠 **Knowledge AI**: RAG / GraphRAG, including work with local models
+- 🔤 **OCR**: text detection and recognition with EasyOCR
+
 ## 🚀 Featured Projects
 
 <table>
