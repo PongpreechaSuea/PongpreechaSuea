@@ -1,6 +1,6 @@
 <p align="right">
   <a href="https://github.com/PongpreechaSuea"><img src="https://img.shields.io/badge/English-7f5af0?style=flat-square" alt="English" /></a>
-  <a href="https://github.com/PongpreechaSuea/PongpreechaSuea/blob/main/README.th.md"><img src="https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-555555?style=flat-square" alt="ภาษาไทย" /></a>
+  <a href="https://github.com/PongpreechaSuea/PongpreechaSuea/blob/main/README.th.md"><img src="assets/th-off.svg" alt="ภาษาไทย" /></a>
 </p>
 
 <p align="center">
@@ -29,53 +29,6 @@ class Pongpreecha:
     interests = ["Space tech", "Robotics", "Quantum computing", "Bio innovation"]
     mission   = "Technology that seamlessly integrates with human life"
 ```
-
-## 🔭 Currently Building
-
-- 👥 **Vision analytics**: people counting with a web console (YOLO, Python, TypeScript, Next.js)
-- 🧠 **Knowledge AI**: RAG / GraphRAG, including work with local models
-- 🔤 **OCR**: text detection and recognition with EasyOCR
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🕸️ <a href="https://github.com/PongpreechaSuea/RAG-Graph">RAG-Graph</a></h3>
-      GraphRAG API: an LLM extracts an entity graph from documents, then combines it with vector search to answer.<br><br>
-      <code>TypeScript</code> <code>MongoDB</code> <code>Azure OpenAI</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/PongpreechaSuea/RAG-Retrieval-Augmented-Generation">RAG Retrieval</a></h3>
-      Full-text, vector and hybrid search on MongoDB Atlas, with experimental RRF / RSF score fusion.<br><br>
-      <code>TypeScript</code> <code>MongoDB Atlas</code> <code>Hybrid Search</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>👁️ <a href="https://github.com/PongpreechaSuea/FaceDetection">FaceDetection</a></h3>
-      YOLOv8 face detection API with image upload, live camera and a web test UI.<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>OpenCV</code> <code>ONNX</code>
-    </td>
-    <td valign="top">
-      <h3>🖼️ <a href="https://github.com/PongpreechaSuea/Text-Search-Image">Text → Image Search</a></h3>
-      Find images with natural language using CLIP.<br><br>
-      <code>Python</code> <code>CLIP</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🔤 <a href="https://github.com/PongpreechaSuea/Train-EsayOCR">Train EasyOCR</a></h3>
-      Custom OCR training pipeline for text detection and recognition.<br><br>
-      <code>Python</code> <code>Deep Learning</code>
-    </td>
-    <td valign="top">
-      <h3>🔐 <a href="https://github.com/PongpreechaSuea/Authentication-Fastapi">Auth FastAPI</a></h3>
-      Modular auth template with JWT, OAuth2 and role-based access control.<br><br>
-      <code>Python</code> <code>FastAPI</code>
-    </td>
-  </tr>
-</table>
 
 <details>
 <summary><b>🧪 More experiments: robotics, algorithms and hackathons</b></summary>

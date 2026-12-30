@@ -1,6 +1,6 @@
 <p align="right">
   <a href="https://github.com/PongpreechaSuea"><img src="https://img.shields.io/badge/English-555555?style=flat-square" alt="English" /></a>
-  <a href="https://github.com/PongpreechaSuea/PongpreechaSuea/blob/main/README.th.md"><img src="https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-7f5af0?style=flat-square" alt="ภาษาไทย" /></a>
+  <a href="https://github.com/PongpreechaSuea/PongpreechaSuea/blob/main/README.th.md"><img src="assets/th-on.svg" alt="ภาษาไทย" /></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=650&lines=Building+RAG+%26+GraphRAG+systems;Computer+Vision%2C+Speech+%26+NLP;Backend+APIs+with+FastAPI+and+TypeScript;Curious+about+space%2C+robotics+%26+quantum" alt="Building RAG and GraphRAG systems, computer vision, speech, NLP and backend APIs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Sarabun&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=650&lines=%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%20AI%20%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%B3%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3;%E0%B8%97%E0%B8%B3%20AI%20%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%A1%E0%B8%AD%E0%B8%87%E0%B8%A0%E0%B8%B2%E0%B8%9E%20%E0%B8%9F%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%20%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%88%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2;%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%20API;%E0%B8%AA%E0%B8%99%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%AD%E0%B8%A7%E0%B8%81%E0%B8%B2%E0%B8%A8%20%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B9%8C%20%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A1" alt="สร้างระบบ AI ที่ตอบคำถามจากเอกสาร · ทำ AI ให้มองภาพ ฟังเสียง และเข้าใจภาษา · พัฒนาระบบหลังบ้านและ API · สนใจเรื่องอวกาศ หุ่นยนต์ และควอนตัม" />
 </p>
 
 <p align="center">
@@ -21,88 +21,38 @@
 
 ## 🧑‍🚀 เกี่ยวกับฉัน
 
-```python
-class Pongpreecha:
-    role      = "AI Engineer & Backend Developer"
-    location  = "กรุงเทพฯ ประเทศไทย 🇹🇭"
-    focus     = ["LLM / RAG", "Computer Vision", "Speech & NLP", "Backend APIs"]
-    interests = ["เทคโนโลยีอวกาศ", "หุ่นยนต์", "ควอนตัมคอมพิวติ้ง", "นวัตกรรมชีวภาพ"]
-    mission   = "เทคโนโลยีที่ผสานเข้ากับชีวิตมนุษย์อย่างไร้รอยต่อ"
-```
-
-## 🔭 กำลังทำอยู่
-
-- 👥 **วิเคราะห์ภาพ**: ระบบนับคนพร้อมเว็บคอนโซล (YOLO, Python, TypeScript, Next.js)
-- 🧠 **AI จัดการความรู้**: RAG / GraphRAG รวมถึงงานกับ local model
-- 🔤 **OCR**: ตรวจจับและอ่านข้อความด้วย EasyOCR
-
-## 🚀 โปรเจกต์เด่น
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🕸️ <a href="https://github.com/PongpreechaSuea/RAG-Graph">RAG-Graph</a></h3>
-      GraphRAG API: ใช้ LLM ดึงกราฟเอนทิตีจากเอกสาร แล้วรวมกับ vector search เพื่อตอบคำถาม<br><br>
-      <code>TypeScript</code> <code>MongoDB</code> <code>Azure OpenAI</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/PongpreechaSuea/RAG-Retrieval-Augmented-Generation">RAG Retrieval</a></h3>
-      ค้นหาแบบ full-text, vector และ hybrid บน MongoDB Atlas พร้อมทดลองรวมคะแนนแบบ RRF / RSF<br><br>
-      <code>TypeScript</code> <code>MongoDB Atlas</code> <code>Hybrid Search</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>👁️ <a href="https://github.com/PongpreechaSuea/FaceDetection">FaceDetection</a></h3>
-      API ตรวจจับใบหน้าด้วย YOLOv8 รองรับการอัปโหลดรูป กล้องสด และมีหน้าเว็บสำหรับทดสอบ<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>OpenCV</code> <code>ONNX</code>
-    </td>
-    <td valign="top">
-      <h3>🖼️ <a href="https://github.com/PongpreechaSuea/Text-Search-Image">Text → Image Search</a></h3>
-      ค้นหารูปภาพด้วยภาษาธรรมชาติโดยใช้ CLIP<br><br>
-      <code>Python</code> <code>CLIP</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🔤 <a href="https://github.com/PongpreechaSuea/Train-EsayOCR">Train EasyOCR</a></h3>
-      ไปป์ไลน์เทรน OCR สำหรับตรวจจับและอ่านข้อความ<br><br>
-      <code>Python</code> <code>Deep Learning</code>
-    </td>
-    <td valign="top">
-      <h3>🔐 <a href="https://github.com/PongpreechaSuea/Authentication-Fastapi">Auth FastAPI</a></h3>
-      เทมเพลตระบบยืนยันตัวตนแบบโมดูล พร้อม JWT, OAuth2 และการกำหนดสิทธิ์ตามบทบาท<br><br>
-      <code>Python</code> <code>FastAPI</code>
-    </td>
-  </tr>
-</table>
+- 💼 ทำงานด้าน AI และพัฒนาระบบหลังบ้าน (Backend)
+- 📍 อยู่ที่กรุงเทพฯ 🇹🇭
+- 🤖 สนใจทำให้ AI ตอบคำถามจากเอกสารได้ มองภาพออก และเข้าใจเสียงกับภาษา
+- 🌌 ชอบเรื่องอวกาศ หุ่นยนต์ ควอนตัมคอมพิวเตอร์ และเทคโนโลยีชีวภาพ
+- 🎯 อยากเห็นเทคโนโลยีเข้ากับชีวิตประจำวันของคนได้อย่างเป็นธรรมชาติ
 
 <details>
-<summary><b>🧪 งานทดลองอื่น ๆ: หุ่นยนต์ อัลกอริทึม และ hackathon</b></summary>
+<summary><b>🧪 ผลงานอื่น ๆ: หุ่นยนต์ อัลกอริทึม และงานแข่ง</b></summary>
 <br>
 
-- 🤖 [Q-Learning on TurtleBot3 (ROS 2)](https://github.com/PongpreechaSuea/Reinforcement_Q_Table_Turtlebot3_ROS2)
-- 🦾 [Soft Pneumatic Gripper](https://github.com/PongpreechaSuea/Soft-Pneumatic-Gripper)
-- 🐍 [Snake AI with Genetic Algorithm + Neural Network](https://github.com/PongpreechaSuea/Genetic-Algorithm-Artificial-Neural-Networks)
-- 🌻 [Sunflower Optimization Algorithm (C++)](https://github.com/PongpreechaSuea/Sunflower-Optimization-Algorithm-SFO)
-- 🌊 [River segmentation with YOLOv8](https://github.com/PongpreechaSuea/Segmentation-River-Model)
-- 📡 [Fast Radio Burst classification](https://github.com/PongpreechaSuea/FastRadioBursts_Classification_SuperAISS3)
-- 🏆 Super AI Engineer Season 3: [Fake News](https://github.com/PongpreechaSuea/Hackathon-Online-Fake-News-Classification) · [Intent Classification](https://github.com/PongpreechaSuea/Hackathon-Online--NLU-Intent-Classification) · [Question Answering](https://github.com/PongpreechaSuea/Hackathon-NLP-Super-AI-SS3-LV2)
+- 🤖 [สอนหุ่นยนต์ TurtleBot3 ให้เรียนรู้เอง (ROS 2)](https://github.com/PongpreechaSuea/Reinforcement_Q_Table_Turtlebot3_ROS2)
+- 🦾 [มือจับหุ่นยนต์แบบนิ่ม ใช้แรงลม](https://github.com/PongpreechaSuea/Soft-Pneumatic-Gripper)
+- 🐍 [AI เล่นเกมงู ที่เก่งขึ้นเองทีละรุ่น](https://github.com/PongpreechaSuea/Genetic-Algorithm-Artificial-Neural-Networks)
+- 🌻 [อัลกอริทึมหาคำตอบที่ดีที่สุด เลียนแบบดอกทานตะวัน (C++)](https://github.com/PongpreechaSuea/Sunflower-Optimization-Algorithm-SFO)
+- 🌊 [ตรวจหาพื้นที่แม่น้ำลำคลองจากภาพ (YOLOv8)](https://github.com/PongpreechaSuea/Segmentation-River-Model)
+- 📡 [แยกประเภทสัญญาณวิทยุจากอวกาศ (Fast Radio Burst)](https://github.com/PongpreechaSuea/FastRadioBursts_Classification_SuperAISS3)
+- 🏆 Super AI Engineer Season 3: [คัดกรองข่าวปลอม](https://github.com/PongpreechaSuea/Hackathon-Online-Fake-News-Classification) · [เดาเจตนาของข้อความ](https://github.com/PongpreechaSuea/Hackathon-Online--NLU-Intent-Classification) · [ระบบถามตอบ](https://github.com/PongpreechaSuea/Hackathon-NLP-Super-AI-SS3-LV2)
 
 </details>
 
 ## 🛠️ เครื่องมือที่ใช้
 
 <p align="center">
-  <b>Languages & Web</b><br>
+  <b>ภาษาโปรแกรมและเว็บ</b><br>
   <img src="https://skillicons.dev/icons?i=go,py,ts,js,cpp,html,nextjs,nodejs" alt="Go, Python, TypeScript, JavaScript, C++, HTML5, Next.js, Node.js" />
 </p>
 <p align="center">
-  <b>Backend & Databases</b><br>
+  <b>ระบบหลังบ้านและฐานข้อมูล</b><br>
   <img src="https://skillicons.dev/icons?i=fastapi,nestjs,express,flask,mongodb,postgres,firebase" alt="FastAPI, NestJS, Express, Flask, MongoDB, PostgreSQL, Firebase" />
 </p>
 <p align="center">
-  <b>AI, Robotics & Cloud</b><br>
+  <b>AI หุ่นยนต์ และคลาวด์</b><br>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,ros,raspberrypi,arduino,blender,docker,gcp,aws,azure" alt="PyTorch, TensorFlow, OpenCV, ROS, Raspberry Pi, Arduino, Blender, Docker, Google Cloud, AWS, Azure" />
 </p>
 
