@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="https://github.com/PongpreechaSuea"><img src="https://img.shields.io/badge/English-7f5af0?style=flat-square" alt="English" /></a>
+  <a href="https://github.com/PongpreechaSuea/PongpreechaSuea/blob/main/README.th.md"><img src="https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-555555?style=flat-square" alt="ภาษาไทย" /></a>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=230&section=header&text=Pongpreecha%20Rattanasoi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20and%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Pongpreecha Rattanasoi, AI Engineer and Backend Developer" />
 </p>
