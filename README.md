@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=230&section=header&text=Pongpreecha%20Rattanasoi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%26%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Pongpreecha Rattanasoi, AI Engineer and Backend Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=230&section=header&text=Pongpreecha%20Rattanasoi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20and%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Pongpreecha Rattanasoi, AI Engineer and Backend Developer" />
 </p>
 
 <p align="center">
